@@ -1,19 +1,4 @@
 {
- "updated": "2026-12-05T16:06:27.096Z",
- "products": [
-  {
-   "code": "2020",
-   "name": "test",
-   "stock": 20,
-   "retail": 350,
-   "wholesale": 250
-  },
-  {
-   "code": "12",
-   "name": "St",
-   "stock": 20,
-   "retail": 200,
-   "wholesale": 300
-  }
- ]
+ "updated": "2026-12-05T16:09:14.605Z",
+ "products": []
 }
