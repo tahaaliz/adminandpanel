@@ -1,0 +1,12 @@
+{
+ "updated": "2026-12-05T16:01:06.067Z",
+ "products": [
+  {
+   "code": "2020",
+   "name": "test",
+   "stock": 20,
+   "retail": 350,
+   "wholesale": 250
+  }
+ ]
+}
